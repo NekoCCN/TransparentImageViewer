@@ -22,5 +22,5 @@ include_directories ("External/SDL_ttf/include")
 add_subdirectory ("External/pre_imgui")
 include_directories ("External/pre_imgui/imgui/include")
 
-# 包含子项目。
+# 子项目
 add_subdirectory ("TransparentImageViewer")
